@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000" role="img">
-<title>GOLDEN DEVCO, INC.: Best of Georgia 2026 Regional Winner, Website Design Firms</title>
+<title>GOLDEN DEVCO, INC.: Best of Georgia 2026 Winner, Website Design Firms</title>
 <desc>Custom text-only recognition card, not an official Georgia Business Journal badge or plaque.</desc>
 <defs><radialGradient id="bg" cx="50%" cy="35%" r="75%"><stop stop-color="#261f18"/><stop offset="1" stop-color="#0e0d0c"/></radialGradient><linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1d49b"/><stop offset="0.53" stop-color="#e0b56f"/><stop offset="1" stop-color="#8d5d37"/></linearGradient></defs>
 <rect x="0" y="0" width="1500" height="1000" fill="url(#bg)"/>
@@ -8,7 +8,7 @@
 <g text-anchor="middle" fill="#faf0d9">
 <text x="750" y="245" font-family="Arial, sans-serif" font-size="33" letter-spacing="7">GOLDEN DEVCO, INC.</text>
 <text x="750" y="465" font-family="Georgia, Times New Roman, serif" font-size="156">Best of Georgia</text>
-<text x="750" y="605" font-family="Arial, sans-serif" font-size="56" fill="#e0b56f" letter-spacing="2">2026 Regional Winner</text>
+<text x="750" y="605" font-family="Arial, sans-serif" font-size="56" fill="#e0b56f" letter-spacing="2">2026 Winner</text>
 <text x="750" y="752" font-family="Georgia, Times New Roman, serif" font-size="86">Website Design Firms</text>
 </g>
 <path d="M662 317h176 M662 821h176" stroke="url(#foil)" stroke-width="2"/>
