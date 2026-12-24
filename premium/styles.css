@@ -9,3 +9,35 @@ header{background:var(--carbon);color:var(--ivory);border-bottom:1px solid #b08c
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 .reel{position:relative;overflow:hidden;aspect-ratio:1.35;background:var(--carbon)}.reel .hero-art-main{width:100%;height:100%;aspect-ratio:auto}.reel-frame{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0}.reel .hero-art-main{animation:reel-main 18s ease-in-out 1 both}.frame-two{animation:reel-two 18s ease-in-out 1 both}.frame-three{animation:reel-three 18s ease-in-out 1 both}@keyframes reel-main{0%,24%,100%{opacity:1;transform:scale(1)}29%,91%{opacity:0;transform:scale(1.045)}}@keyframes reel-two{0%,25%,60%,100%{opacity:0;transform:scale(1.035)}31%,55%{opacity:1;transform:scale(1)}}@keyframes reel-three{0%,57%,94%,100%{opacity:0;transform:scale(1.025)}63%,88%{opacity:1;transform:scale(1)}}@media(max-width:680px){.reel{aspect-ratio:1.72}}@media(prefers-reduced-motion:reduce){.reel .hero-art-main{opacity:1;transform:none;animation:none}.reel-frame{display:none}}
 .hero-actions .button.ghost{border-color:transparent;padding-inline:3px;text-decoration:underline;text-underline-offset:5px;color:var(--champagne);font-weight:500}.hero-actions .button.ghost:hover{background:none;color:var(--ivory)}.hero-art-note span:last-child{display:flex;align-items:center;gap:13px;flex-wrap:wrap;justify-content:flex-end}.motion-toggle{border:0;background:none;color:var(--fog);font:inherit;text-transform:uppercase;letter-spacing:.08em;padding:4px;min-height:32px}.motion-toggle:hover{color:var(--champagne)}.reel.paused img{animation-play-state:paused!important}@media(prefers-reduced-motion:reduce){.motion-toggle{display:none}}
+
+/* Approved visual boards: independent editorial poster artwork, one brief project montage. */
+.hero-concept{background-image:none!important;background:var(--carbon);min-height:640px}
+.hero-concept:before{background:url("assets/hero.jpg") center center/cover no-repeat;opacity:1;z-index:-2}
+.hero-concept:after{background:linear-gradient(90deg,#0b0b0cbd 0%,#0b0b0c2e 48%,transparent 73%);z-index:-1}
+.hero-concept .hero-grid{grid-template-columns:1fr 1fr;gap:32px;min-height:640px;position:relative}
+.hero-concept .hero-art{align-self:end;padding:0;min-width:0}
+.hero-concept .hero-art:before{display:none}
+.hero-concept .reel{background:transparent;aspect-ratio:1.55;isolation:isolate}
+.hero-concept .reel img{border:0;box-shadow:none;opacity:0;object-fit:cover}
+.hero-concept .reel .hero-art-main{animation:show-one 24s ease-in-out 1 both}
+.hero-concept .frame-two{animation:show-two 24s ease-in-out 1 both}
+.hero-concept .frame-three{animation:show-three 24s ease-in-out 1 both}
+@keyframes show-one{0%,9%,39%,100%{opacity:0;transform:scale(1.035)}15%,33%{opacity:1;transform:scale(1)}}
+@keyframes show-two{0%,35%,67%,100%{opacity:0;transform:scale(1.04)}41%,61%{opacity:1;transform:scale(1)}}
+@keyframes show-three{0%,63%,94%,100%{opacity:0;transform:scale(1.04)}69%,88%{opacity:1;transform:scale(1)}}
+.hero-concept .hero-art-note{justify-content:flex-end;text-align:right;color:#fff;filter:drop-shadow(0 1px 4px #000);padding:12px 0}
+.hero-concept .hero-art-note>span:first-child{display:none}
+.hero-concept .motion-toggle{background:#111112d9;border:1px solid #d2ab6a80;padding:8px 12px;color:var(--ivory);min-height:44px}
+.studio-hero{position:relative;isolation:isolate;color:var(--ivory);background:var(--carbon);overflow:hidden;border-bottom:1px solid var(--champagne)}
+.studio-visual{position:absolute;inset:0;background:url("assets/studios-camera.jpg") center center/cover no-repeat;z-index:-2}
+.studio-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0cd0 0%,#0b0b0c80 33%,#0b0b0c12 73%);z-index:-1}
+.studio-copy{min-height:600px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:78px 0}
+.studio-copy h1{font-size:clamp(3.3rem,7.1vw,6.25rem);letter-spacing:-.055em;max-width:720px}
+.studio-copy h1 em{color:var(--champagne)}
+.studio-copy p:not(.eyebrow):not(.breadcrumbs){max-width:475px;color:#eee5d8;margin:22px 0;font-size:1.1rem}
+.studio-copy .eyebrow{color:var(--champagne)}
+.film-link{color:var(--champagne);text-decoration:underline;text-underline-offset:4px;margin-top:16px}
+@media(max-width:680px){.hero-concept{min-height:unset}.hero-concept:before,.hero-concept:after{display:none}.hero-concept .hero-grid{width:100%;display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:0;padding:0}.hero-concept .hero-art{order:-1;width:100%;background:url("assets/hero.jpg") 73% center/cover no-repeat;aspect-ratio:1.45;display:flex;flex-direction:column;justify-content:flex-end}.hero-concept .hero-text{padding:36px 20px 42px}.hero-concept .hero-art .reel{aspect-ratio:auto;flex:1}.hero-concept .hero-art-note{padding:8px 14px 8px}.studio-hero:after{display:none}.studio-visual{position:relative;height: min(67vw,340px);background-position:72% center}.studio-copy{min-height:0;padding:36px 0 42px}.studio-copy h1{font-size:3.35rem}.studio-copy p:not(.eyebrow):not(.breadcrumbs){font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.hero-concept .reel img{opacity:0!important;animation:none!important}.hero-concept .hero-art-note .motion-toggle{display:none}}
+@media(min-width:951px){.hero-concept h1{font-size:clamp(4.1rem,5.4vw,5.35rem)}}
+@media(max-width:680px){.hero-concept h1{font-size:clamp(2.55rem,10.7vw,3.5rem)}.nav .links{display:contents}.nav .brand{order:-3}.nav .header-cta{order:-2;margin-left:auto}.nav:after{content:"";flex-basis:100%;height:0;order:-1}.nav{gap:4px 13px}.nav .links>a:not(.button),.nav summary{font-size:.78rem}.studio-copy h1{font-size:clamp(2.6rem,10.8vw,3.35rem)}}
