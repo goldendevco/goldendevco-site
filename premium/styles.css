@@ -41,3 +41,17 @@ header{background:var(--carbon);color:var(--ivory);border-bottom:1px solid #b08c
 @media(prefers-reduced-motion:reduce){.hero-concept .reel img{opacity:0!important;animation:none!important}.hero-concept .hero-art-note .motion-toggle{display:none}}
 @media(min-width:951px){.hero-concept h1{font-size:clamp(4.1rem,5.4vw,5.35rem)}}
 @media(max-width:680px){.hero-concept h1{font-size:clamp(2.55rem,10.7vw,3.5rem)}.nav .links{display:contents}.nav .brand{order:-3}.nav .header-cta{order:-2;margin-left:auto}.nav:after{content:"";flex-basis:100%;height:0;order:-1}.nav{gap:4px 13px}.nav .links>a:not(.button),.nav summary{font-size:.78rem}.studio-copy h1{font-size:clamp(2.6rem,10.8vw,3.35rem)}}
+/* Screen-locked project playback. The still and the mask share the photo's native coordinates. */
+.hero-concept .hero-art .reel{display:none}
+.hero-concept .hero-art-note .motion-toggle{display:none}
+.hero-concept.monitor-ready .hero-art-note .motion-toggle{display:inline-block}
+.hero-concept .monitor-plane{position:absolute;left:50%;top:50%;width:1672px;height:941px;transform-origin:center;pointer-events:none;z-index:-1;visibility:hidden}
+.hero-concept.monitor-ready .monitor-plane{visibility:visible}
+.hero-concept .monitor-plane .reel{position:absolute;left:0;top:0;width:480px;height:360px;aspect-ratio:auto;transform-origin:0 0;overflow:hidden;background:transparent;border:0;box-shadow:none}
+.hero-concept .monitor-plane .reel img{width:100%;height:100%;object-fit:cover;object-position:center;box-shadow:none;border:0;filter:brightness(.86) saturate(.94)}
+.hero-concept:not(.monitor-ready) .monitor-plane img{animation:none!important;opacity:0!important}
+.hero-concept .hero-art-note .motion-toggle{padding:6px 9px;background:#111112bc;border:1px solid #d2ab6a55;font-size:.63rem}
+.hero-concept .hero-art-note{padding:6px 0}
+@media(min-width:951px){.hero-concept .hero-grid{min-height:max(640px,44vw)}}
+@media(max-width:680px){.hero-concept .hero-art-note{display:none}.hero-concept .hero-art{background-position:73% center}.hero-concept .monitor-plane{display:none}}
+@media(prefers-reduced-motion:reduce){.hero-concept .monitor-plane,.hero-concept .hero-art-note .motion-toggle{display:none!important}}
