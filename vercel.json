@@ -17,5 +17,9 @@
       "destination": "/",
       "permanent": true
     }
-  ]
+  ],
+  "framework": null,
+  "buildCommand": "node premium/build.mjs --public",
+  "outputDirectory": "premium/dist",
+  "installCommand": ""
 }
