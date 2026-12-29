@@ -52,7 +52,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(8,10,13,.94);backdrop-fi
 .portfolio-body p{color:#b9b9b8;margin:0 0 24px;line-height:1.7}
 .portfolio-link{display:inline-flex;text-decoration:none;color:#f0cd8e;font-weight:750;gap:11px;align-items:center;border-bottom:1px solid rgba(240,205,142,.45);padding-bottom:5px}
 .portfolio-link:hover{color:white}
-:is(.portfolio-card--swat,.portfolio-card--lilmamas,.portfolio-card--goldennumbers,.portfolio-card--cakehead) .portfolio-image{box-sizing:border-box;padding:8% 8% 7%;background:radial-gradient(ellipse at 85% 0%,#573725 0%,#211914 45%,#101014 85%)} :is(.portfolio-card--swat,.portfolio-card--lilmamas,.portfolio-card--goldennumbers,.portfolio-card--cakehead) .portfolio-image img{border:1px solid #aa8752;border-radius:5px;box-shadow:0 4px 12px rgba(0,0,0,.5)} .portfolio-grid--four .portfolio-card{display:flex;flex-direction:column} .portfolio-grid--four .portfolio-body{flex:1;display:flex;flex-direction:column;align-items:flex-start} .portfolio-grid--four .portfolio-link{margin-top:auto} .portfolio-grid--four .portfolio-link:focus-visible{outline:2px solid #f0cd8e;outline-offset:5px;border-radius:2px}
+:is(.portfolio-card--swat,.portfolio-card--lilmamas,.portfolio-card--goldennumbers,.portfolio-card--cakehead,.portfolio-card--lvj) .portfolio-image{box-sizing:border-box;padding:8% 8% 7%;background:radial-gradient(ellipse at 85% 0%,#573725 0%,#211914 45%,#101014 85%)} :is(.portfolio-card--swat,.portfolio-card--lilmamas,.portfolio-card--goldennumbers,.portfolio-card--cakehead,.portfolio-card--lvj) .portfolio-image img{border:1px solid #aa8752;border-radius:5px;box-shadow:0 4px 12px rgba(0,0,0,.5)} .portfolio-grid--four .portfolio-card{display:flex;flex-direction:column} .portfolio-grid--four .portfolio-body{flex:1;display:flex;flex-direction:column;align-items:flex-start} .portfolio-grid--four .portfolio-link{margin-top:auto} .portfolio-grid--four .portfolio-link:focus-visible{outline:2px solid #f0cd8e;outline-offset:5px;border-radius:2px}
 .venture-mark h2{font-family:Georgia,serif;font-weight:400}
 @media(max-width:780px){.hero{min-height:560px;padding:80px 0 90px}.hero h1{font-size:clamp(48px,11vw,68px)}.portfolio-grid{grid-template-columns:1fr}.portfolio-head{display:block}.portfolio-body{padding:24px}.nav{height:82px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
@@ -118,6 +118,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(8,10,13,.94);backdrop-fi
 .bo-ga-feature a{color:#f1cd8a;text-underline-offset:3px}
 .bo-ga-about{margin:16px 0 0}.bo-ga-about a,.bo-ga-foot{text-underline-offset:3px}.bo-ga-foot{color:inherit}
 @media(max-width:560px){.bo-ga-feature{grid-template-columns:1fr}.bo-ga-feature img{max-width:270px}}
+@media(min-width:781px){.polish-work .portfolio-card--lvj:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 13px)}}
 </style>
 <style id="devco-christmas-style">
 #devco-christmas{display:block;width:100%;height:76px;overflow:hidden;pointer-events:none;background:#08090b}
@@ -206,6 +207,15 @@ header{position:sticky;top:0;z-index:40;background:rgba(8,10,13,.94);backdrop-fi
     <h3>Equity Bridge Consulting</h3>
     <p>A founder-led medical affairs website that brings Dr. Harris’s services, published research, and inquiry path together.</p>
     <a class="portfolio-link" href="https://ebcmedicalaffairs.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Equity Bridge Consulting website (opens in a new tab)">Visit the live website ↗</a>
+  </div>
+</article>
+<article class="portfolio-card portfolio-card--lvj" id="lvj-creations">
+  <div class="portfolio-image"><img src="assets/featured_lvj_creations.webp" width="1200" height="750" alt="LVJ Creations storefront with a gold crown logo and a jeweled purple collar" loading="lazy" decoding="async"></div>
+  <div class="portfolio-body">
+    <span class="portfolio-tag">E-commerce · Payhip Redesign</span>
+    <h3>LVJ Creations LLC</h3>
+    <p>We redesigned this pet accessories boutique around how shoppers choose a collar. They can browse by pet and size, compare designs, and find a matching keychain.</p>
+    <a class="portfolio-link" href="https://payhip.com/LVJCreationsLLC" target="_blank" rel="noopener noreferrer" aria-label="Visit the LVJ Creations boutique (opens in a new tab)">Visit the live website ↗</a>
   </div>
 </article>
 </div></div></section>
