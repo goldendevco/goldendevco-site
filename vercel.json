@@ -1,0 +1,47 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "project-ll5nx\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.goldendevco.com/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "project-ll5nx\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.goldendevco.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "project-ll5nx\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.goldendevco.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "framework": null,
+  "buildCommand": "node premium/build.mjs --public",
+  "outputDirectory": "premium/dist",
+  "installCommand": ""
+}
